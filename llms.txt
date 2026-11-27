@@ -1,0 +1,71 @@
+# 微信公众号从 0 到 1 起号与商业化 · 保姆级开源攻略
+
+> 微信公众号从 0 到 1 的开源攻略：24 章、30 天 SOP、模板与同源 PDF。不承诺爆款或收入。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/wechat-account-launch-handbook
+- 在线地址：https://aipmandy.github.io/wechat-account-launch-handbook/
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-15
+
+## 这是什么
+
+这是一份开源攻略：24 章正文、30 天 SOP、可编辑模板，以及由同一组 Markdown 生成的 PDF。面向零基础公众号作者、AI 垂直号、个人 IP 与企业内容团队。
+核心目标： 帮一个完全没有运营经验的人，从注册、定位、验证用户需求，走到发布可核实的原创内容、复盘、获得匹配的商业询盘，并在发生合作时完成合规交付与回款。不承诺 30 天必爆、100 粉收入、月入十万、算法捷径。
+
+## 主要页面
+
+- [00｜先用这张地图：7 天能启动，30 天能验证｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/00-start-here.html)
+- [01｜三种公众号商业模型：先选收入逻辑｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/01-three-models.html)
+- [02｜注册、主体选择与安全配置：从零逐项操作｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/02-registration.html)
+- [03｜定位不是赛道关键词，而是可重复的用户价值｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/03-positioning.html)
+- [04｜对标研究：学需求和结构，不抄账号与文章｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/04-competitor-research.html)
+- [05｜用真实问题库代替“拍脑袋追热点”｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/05-user-research.html)
+- [06｜内容矩阵：可搜索、可分享、可信任、可转化｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/06-content-system.html)
+- [07｜选题评分：不是追热点，而是挑能帮人做成的事｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/07-topic-selection.html)
+- [08｜一篇高质量公众号文章的端到端工作流｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/08-article-workflow.html)
+- [09｜标题与封面：提高理解与点击，不做标题党｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/09-headlines.html)
+- [10｜排版、配图、发表：手机端一屏一个焦点｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/10-design-publish.html)
+- [11｜第一周冷启动：没有粉丝也能验证内容｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/11-cold-start.html)
+- [12｜30 天执行 SOP：每一天具体做什么｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/12-30day-sop.html)
+- [13｜商业化全景：从阅读量走到真实订单｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/13-business-model.html)
+- [14｜让品牌愿意合作的内容：先实测，再写稿｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/14-commercial-content.html)
+- [15｜没有商单怎么办：媒体包、品牌清单、主动建联｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/15-commercial-prospecting.html)
+- [16｜商单报价与合同：把歧义消灭在动笔之前｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/16-brief-pricing-contract.html)
+- [17｜交付 SOP：从需求到实测、审核、发布、回款｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/17-commercial-delivery.html)
+- [18｜一个人先跑通，再复制成小团队｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/18-team-and-dashboard.html)
+- [19｜案例研究：西堂的公众号商单系统究竟可复制什么？｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/19-xitang-case-study.html)
+- [20｜2026 规则与合规：哪些是确定信息，哪些只是传言｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/20-2026-rules.html)
+- [21｜Andy 实战版：让公众号成为开源项目与商业服务入口｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/21-andy-case-playbook.html)
+- [22｜常见失败定位：没有流量、没有订单、一直返工｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/22-failure-diagnostics.html)
+- [23｜证据与来源方法：怎样做到可核验，而不是假装「100%」｜公众号起号开源攻略](https://aipmandy.github.io/wechat-account-launch-handbook/chapters/23-evidence-and-sources.html)
+- [微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy](https://aipmandy.github.io/wechat-account-launch-handbook/)
+
+## 内容目录
+
+- 阅读入口
+- 从哪里开始
+- 两篇指定研究资料，分工明确
+- 与其他开源工具的边界
+- 网站可用工具
+- 从 Markdown 一键生成网站和 PDF
+- 授权与诚信
+- 关于作者与服务
+
+## 关键事实
+
+- 名称：微信公众号从 0 到 1 起号与商业化 · 保姆级开源攻略
+- 类型：中文开源项目 / 学习手册
+- 内容规模：24 章
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文
+- 最近更新：2026-11-15
+- 仓库：https://github.com/AIPMAndy/wechat-account-launch-handbook
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/wechat-account-launch-handbook/llms.txt)
