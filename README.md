@@ -112,6 +112,6 @@ GitHub Pages 工作流是 `.github/workflows/pages.yml`。它在 `GET /repos/{ow
 - 微信：**`AIPMAndy`**（备注「公众号」）
 - 个人官网：[metaver.vip](https://metaver.vip/) / [服务介绍](https://metaver.vip/services)
 - 公司官网：[星觉科技 a6no1.cn](https://www.a6no1.cn/)
-- GitHub：[AIPMAndy](https://github.com/AIPMAndy) · 公众号搜索：**AI 酋长 Andy**
+- GitHub：[AIPMAndy](https://github.com/AIPMAndy) · 公众号搜索：**AI酋长Andy**
 
 **这份教程免费、无需私信或关注才能阅读；需要咨询、陪跑或企业合作可自愿联系。**
