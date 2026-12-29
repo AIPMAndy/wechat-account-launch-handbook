@@ -34,4 +34,4 @@
 
 网站及构建代码遵循仓库 MIT License；原创教程与模板依照 [CONTENT_LICENSE.md](CONTENT_LICENSE.md) 的 CC BY 4.0；第三方内容仍归权利人所有。
 
-作者：AI 酋长 Andy · GitHub [AIPMAndy](https://github.com/AIPMAndy) · [个人官网](https://metaver.vip/) · [星觉科技](https://www.a6no1.cn/) · 微信 `AIPMAndy`。
+作者：AI酋长Andy · GitHub [AIPMAndy](https://github.com/AIPMAndy) · [个人官网](https://metaver.vip/) · [星觉科技](https://www.a6no1.cn/) · 微信 `AIPMAndy`。
