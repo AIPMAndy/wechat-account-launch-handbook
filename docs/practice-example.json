@@ -1,0 +1,55 @@
+{
+  "format": "worked-example/v1",
+  "guide": "wechat-account-launch-handbook",
+  "canonical": "https://aipmandy.github.io/wechat-account-launch-handbook/#worked-example",
+  "type": "teaching_example",
+  "authentication": false,
+  "read_only": true,
+  "question": "公众号第一周没有真实读者反馈，怎么选题？",
+  "answer": "把猜想和读者原话分开。先写一条能亲自验证的问题，标明来源，再记录输入、操作和结果。没有反馈时只称为选题假设。",
+  "inputs": {
+    "day": 5,
+    "scenario": "weekly_report_revisions",
+    "authorized_reader_quotes": []
+  },
+  "expected_output": {
+    "hypotheses": 1,
+    "verified_reader_quotes": 0,
+    "next_day_to_test": 7,
+    "completed": false
+  },
+  "steps": "打开第 5 天“找问题”。假设有人想知道周报怎样少返工，这里没有真实留言，只有一条示例。",
+  "result": "记录 1 条待验证选题、0 条已核实读者反馈。第 7 天可用虚构周报测试一遍，保留前后差异。",
+  "on_error": "缺少授权或含有身份信息时不要摘录。不要凭空补满十条原话。",
+  "next_step": "进入第 7 天的工作流，按实测记录表填写材料来源和测试结果。",
+  "evidence_boundary": "教学演示。未核验真实用户需求、订单或回款。",
+  "source_review": "2026-12-29",
+  "action": "https://aipmandy.github.io/wechat-account-launch-handbook/?lang=zh&example=5#exercise",
+  "markdown": "https://aipmandy.github.io/wechat-account-launch-handbook/practice-example.md",
+  "sources": [
+    {
+      "title": "需求调研章节",
+      "title_en": "Reader research",
+      "url": "https://aipmandy.github.io/wechat-account-launch-handbook/chapters/05-user-research.html"
+    },
+    {
+      "title": "一手实测记录",
+      "title_en": "Test log",
+      "url": "https://aipmandy.github.io/wechat-account-launch-handbook/templates/test-log.md"
+    },
+    {
+      "title": "选题验证方法",
+      "title_en": "Topic selection",
+      "url": "https://aipmandy.github.io/wechat-account-launch-handbook/chapters/07-topic-selection.html"
+    }
+  ],
+  "en": {
+    "question": "How do I pick a first WeChat article without reader feedback?",
+    "answer": "Separate ideas from reader quotes. Record the source, inputs, steps and outcome of one question you can test. Without feedback, call it a hypothesis.",
+    "steps": "Open Day 5. Suppose a writer wants fewer weekly-report revisions. This is a fictional prompt with no reader message.",
+    "result": "Log one hypothesis and zero verified reader responses. On Day 7, try a fictional report and keep a before-and-after comparison.",
+    "on_error": "Skip unauthorized or identifying material. Never invent quotes to fill a quota.",
+    "next_step": "Use the Day 7 workflow and log the source and test outcome.",
+    "evidence_boundary": "Teaching example. No verified customer demand, order or payment."
+  }
+}

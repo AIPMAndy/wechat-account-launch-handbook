@@ -14,6 +14,14 @@ python -m http.server 8000 -d docs
 # 打开 http://127.0.0.1:8000/
 ```
 
+## 一次可核对的练习
+
+**公众号第一周没有真实读者反馈，怎么选题？** 把猜想和读者原话分开。先写一条能亲自验证的问题，标明来源，再记录输入、操作和结果。没有反馈时只称为选题假设。
+
+[按步骤核对](docs/practice-example.md) · [读取输入和预期结果](docs/practice-example.json) · [网页练习](https://aipmandy.github.io/wechat-account-launch-handbook/?lang=zh&example=5#exercise)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
